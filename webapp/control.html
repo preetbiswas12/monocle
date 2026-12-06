@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#0b0e14" />
+  <title>OpenCluely · Mobile Control</title>
+  <link rel="stylesheet" href="control.css" />
+</head>
+<body>
+  <div class="wrap">
+    <h1>Mobile Control</h1>
+    <p class="sub">Control the desktop overlay through your configured relay.</p>
+
+    <div class="card">
+      <div class="status"><span class="dot" id="dot"></span><span id="status-text">Disconnected</span></div>
+      <label for="relay-url">Relay URL</label>
+      <input id="relay-url" type="url" placeholder="wss://relay.example.com" autocomplete="off" />
+      <label for="relay-room">Room</label>
+      <input id="relay-room" type="text" placeholder="my-room" autocomplete="off" />
+      <label for="relay-token">Token</label>
+      <input id="relay-token" type="password" placeholder="shared secret" autocomplete="off" />
+      <div class="row">
+        <button id="btn-connect" class="primary">Connect</button>
+        <button id="btn-disconnect" disabled>Disconnect</button>
+      </div>
+      <p class="hint" id="pairing-hint">Use the same URL, room and token configured on the desktop app.</p>
+    </div>
+
+    <div class="card">
+      <h2>Overlay</h2>
+      <div class="row">
+        <button id="btn-show">Show</button>
+        <button id="btn-hide">Hide</button>
+      </div>
+      <div class="row" style="margin-top:8px">
+        <button id="btn-click-on">Click-through on</button>
+        <button id="btn-click-off">Click-through off</button>
+      </div>
+      <label for="opacity" style="margin-top:14px">Opacity <span id="opacity-value">100%</span></label>
+      <input id="opacity" type="range" min="10" max="100" value="100" />
+      <button id="btn-opacity" style="width:100%">Apply opacity</button>
+    </div>
+
+    <div class="card">
+      <h2>Move</h2>
+      <div class="row four">
+        <button id="btn-up">↑</button>
+        <button id="btn-down">↓</button>
+        <button id="btn-left">←</button>
+        <button id="btn-right">→</button>
+      </div>
+      <p class="hint">Each press moves the bound overlay windows by 20 pixels.</p>
+    </div>
+
+    <div class="card">
+      <h2>Content</h2>
+      <textarea id="content" placeholder="Text to display on the overlay"></textarea>
+      <button id="btn-content" class="primary" style="width:100%">Send to overlay</button>
+    </div>
+
+    <div class="card">
+      <h2>Activity</h2>
+      <div class="log" id="log">Ready.</div>
+    </div>
+  </div>
+
+  <script src="control.js"></script>
+</body>
+</html>

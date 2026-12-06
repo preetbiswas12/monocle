@@ -1,0 +1,13 @@
+{
+  "name": "opencluely-mobile-relay",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Small self-hostable WebSocket relay for mobile-to-desktop control.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}
