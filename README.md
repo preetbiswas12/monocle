@@ -20,10 +20,6 @@ Real-time AI help on a stealth overlay that screen sharing cannot see. Ask by vo
 
 </div>
 
-## Demo
-
-https://github.com/user-attachments/assets/896a7140-1e85-405d-bfbe-e05c9f3a816b
-
 ## What it is
 
 OpenCluely is a desktop app for technical interviews and practice. It places a small overlay on your screen that recording and conferencing tools do not capture. You can speak a question or take a screenshot, and the AI answers in real time. The answer streams into a floating window and an optional chat panel, with clean code blocks and syntax highlighting.
